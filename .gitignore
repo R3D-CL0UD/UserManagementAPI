@@ -1,0 +1,18 @@
+# Build outputs
+bin/
+obj/
+
+# User secrets / local config
+UserManagementAPI/Properties/launchSettings.json
+
+# ReSharper
+*.user
+
+# Docker
+.dockerignore
+
+# OpenAPI / Scalar generated files
+UserManagementAPI/Dockerfile
+
+# Memory
+memory/
